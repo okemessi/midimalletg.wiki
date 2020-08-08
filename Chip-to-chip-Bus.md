@@ -1,0 +1,1 @@
+This section defines the communication specifications between the MCU chips.
