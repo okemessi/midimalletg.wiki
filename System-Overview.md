@@ -24,7 +24,7 @@ For specific design, see [System block diagram](https://github.com/okemessi/midi
 ![key map](https://github.com/okemessi/midimalletg/blob/master/docs/region.png)
 
 ## MCU units
-For availability, use the PIC microcontroller.
+For availability, PIC microcontrollers are adopted.
 ### 16-bit MCU
 * PIC24FJ64GA002 (without USB)
 * PIC24FJ64GB002 (with USB: you should choose this if you want to add USB MIDI function)
