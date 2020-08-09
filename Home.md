@@ -23,3 +23,6 @@ The development of this project will base on these policies:
 #2 Reproducibility (Anyone can access easily to codes and parts to make one)
 
 #3 Modifiability (Anyone can modify the spec easily (e.g. changing MCU chips, changing the number of keys, etc.))
+
+# Note
+This project is currently under development, and the content of this wiki changes frequently without notice.
