@@ -1,5 +1,5 @@
 Welcome to the midimalletg wiki!
-#Contents
+# Contents
 ## System Overview
 * [System Overview](https://github.com/okemessi/midimalletg/wiki/System-Overview)
 * [System block diagram](https://github.com/okemessi/midimalletg/wiki/System-block-diagram)
