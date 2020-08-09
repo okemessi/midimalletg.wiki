@@ -5,7 +5,7 @@ Welcome to the midimalletg wiki!
 * [System block diagram](https://github.com/okemessi/midimalletg/wiki/System-block-diagram)
 ## Specification
 * [Internal Bus](https://github.com/okemessi/midimalletg/wiki/Internal-Bus)
-* [Hardware example](https://github.com/okemessi/midimalletg/wiki/Hardware-example) (Reference)
+* [Hardware example](https://github.com/okemessi/midimalletg/wiki/Hardware-example) (Reference)(With pictures)
 
 # What is this project?
 
