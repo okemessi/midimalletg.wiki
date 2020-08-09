@@ -1,0 +1,1 @@
+![Block diagram](https://github.com/okemessi/midimalletg/blob/master/docs/block_diagram.png)
