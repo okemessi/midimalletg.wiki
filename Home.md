@@ -2,8 +2,8 @@ Welcome to the midimalletg wiki!
 #Contents
 ## System Overview
 * [System Overview](https://github.com/okemessi/midimalletg/wiki/System-Overview)
-## Specification
 * [System block diagram](https://github.com/okemessi/midimalletg/wiki/System-block-diagram)
+## Specification
 * [Internal Bus](https://github.com/okemessi/midimalletg/wiki/Internal-Bus)
 
 # What is this project?
