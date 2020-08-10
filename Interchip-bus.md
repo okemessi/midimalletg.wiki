@@ -14,18 +14,56 @@ The MCU boards are connected by 8P8C straight RJ45 cables, which are commonly us
 | 7   |  Br/|GND| 
 | 8   |  Br |GND| 
 
-#Data Format
+# Data Format
 * Speed: 
 * 9-bit (w/ ADEN bit)
 
+## Calling (16-bit MCUs -> 8-bit MCU)
+* Data format: ADEN + (Hamming Syndrome) + MCU address
+* Message length = 1byte
+
+|MCU address|ADEN| D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 |(Hamming coded ID)|
+|---|--- |--- |--- |--- |--- |--- |--- |--- |--- |---|
+||1   |0   |(A3⊕A2⊕A1)  |(A3⊕A1⊕A0)   |(A3⊕A2⊕A0)    |A3   |A2  |A1  |A0  |
+|#0|1|0|0|0|0|0|0|0|0|0x00|
+|#1|1|0|0|1|1|0|0|0|1|0x31|
+|#2|1|0|1|1|0|0|0|1|0|0x62|
+|#3|1|0|1|0|1|0|0|1|1|0x53|
+|#4|1|0|1|0|1|0|1|0|0|0x54|
+|#F (16-bit MCU: End-of-Message signal)|1|0|1|1|1|1|1|1|1|0x80|
+
+(A: MCU address (1-5))
+
+## LED display (16-bit MCUs -> 8-bit MCU)
+* Data format: Command + LED data (a-g) x 3
+* Message length = 4byte
+
+|ADEN | D7  | D6  | D5  | D4  | D3  | D2  | D1  | D0  ||ADEN | D7  | D6  | D5  | D4  | D3  | D2  | D1  | D0  ||ADEN | D7  | D6  | D5  | D4  | D3  | D2  | D1  | D0  | 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |--- | --- | --- | --- | --- | --- | --- | --- | --- | --- |--- | --- | --- | --- | --- | --- | --- | --- | --- | 
+|0|C2|C1|C0|3g|3f|3e|3d|3c||0|3b|3a|2g|2f|2e|2d|2c|2b||0|2a|1g|1f|1e|1d|1c|1b|1a| 
+
+(C: Command(below) 1-3: Digit (1: right hand) a-g: Segment)
+
+###LED Command
+|Command|meaning|
+|---|---|
+|000|Lit (Dynamic lighting @ 20ms /digit)|
+|001|Continuous brink  (180ms lit + 180ms off)|
+|010|Short brink ((60ms lit + 60ms off) x 2 + lit)|
+
 ## General inputs (8-bit MCUs -> 16-bit MCU)
 * Data format: 5-bit Key no. + 10-bit ADC output (For switches: 1111111111 or 0000000000)
+* Message length = 2byte
 
 |ADEN | D7  | D6  | D5  | D4  | D3  | D2  | D1  | D0  ||ADEN | D7  | D6  | D5  | D4  | D3  | D2  | D1  | D0  | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |--- | --- | --- | --- | --- | --- | --- | --- | --- | 
 |0|0|K4|K3|K2|K1|K0|AD9|AD8||0|AD7|AD6|AD5|AD4|AD3|AD2|AD1|AD0| 
 
 (K: Key number AD: ADC output)
+
+### End-of-Message signal
+The end-of-Message signal should be transmitted after all general inputs.
+* Data format: Calling for 16bit-MCU (address: #0xF)
 
 ### Key No.
 |Key No<br>|#1 Input (NW)|#2 Input (SW)|#3 Input (SE)|#4 Input (NE) (#MIDI Note No.)|
@@ -53,4 +91,3 @@ The MCU boards are connected by 8P8C straight RJ45 cables, which are commonly us
 |20|||||
 |︙|||||
 |31|||||
-
