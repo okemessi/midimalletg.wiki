@@ -1,7 +1,7 @@
 This section defines the communication specifications between the MCU chips.
 
 # Hardware
-The MCU boards are connected by 8P8C straight RJ45 cables, which are generally used for LAN connection.
+The MCU boards are connected by 8P8C straight RJ45 cables, which are commonly used for LAN connection.
 ## Pin assign
 |No | Color | Function | 
 | --- | --- | --- | 
