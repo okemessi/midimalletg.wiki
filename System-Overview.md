@@ -29,5 +29,5 @@ For availability, PIC microcontrollers are adopted.
 * PIC24FJ64GA002 (without USB)
 * PIC24FJ64GB002 (with USB: you should choose this if you want to add USB MIDI function)
 ### 8-bit MCU
-* PIC16F18857 (28-pin, capable of 20 key inputs + 1 Vref + 3 UARTs + 3 VCC/VDDs + 1 MCLR)
-* PIC16F18877 (40-pin, capable of 31 key inputs + 1 Vref + 3 UARTs + 4 VCC/VDDs + 1 MCLR)
+* PIC16F18857 (28-pin, capable of 19 key inputs + 2 Vref + 3 UARTs + 3 VCC/VDDs + 1 MCLR)
+* PIC16F18877 (40-pin, capable of 30 key inputs + 2 Vref + 3 UARTs + 4 VCC/VDDs + 1 MCLR)
