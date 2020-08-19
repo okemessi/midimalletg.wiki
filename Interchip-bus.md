@@ -47,9 +47,9 @@ The MCU boards are connected by 8P8C straight RJ45 cables, which are commonly us
 ### LED Commands
 |Command|meaning|
 |---|---|
-|000|Lit (Dynamic lighting @ 20ms /digit)|
+|000|Lit (Dynamic lighting @ 5ms /digit)|
 |001|Continuous brink  (180ms lit + 180ms off)|
-|010|Short brink ((60ms lit + 60ms off) x 2 + lit)|
+|010|Short brink ((30ms off + 30ms lit) x 3)|
 
 ## General inputs (8-bit MCUs -> 16-bit MCU)
 * Data format: 5-bit Key no. + 10-bit ADC output (For switches: 1111111111 or 0000000000)
