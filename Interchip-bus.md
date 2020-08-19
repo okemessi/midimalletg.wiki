@@ -30,7 +30,7 @@ The MCU boards are connected by 8P8C straight RJ45 cables, which are commonly us
 |#2|1|0|1|1|0|0|0|1|0|0x62|
 |#3|1|0|1|0|1|0|0|1|1|0x53|
 |#4|1|0|1|0|1|0|1|0|0|0x54|
-|#F (16-bit MCU: End-of-Message signal)|1|0|1|1|1|1|1|1|1|0x80|
+|#F (16-bit MCU: End-of-Message signal)|1|0|1|1|1|1|1|1|1|0x7F|
 
 (A: MCU address (1-5))
 
