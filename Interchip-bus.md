@@ -62,7 +62,7 @@ The MCU boards are connected by 8P8C straight RJ45 cables, which are commonly us
 (K: Key number AD: ADC output)
 
 ### End-of-Message signal
-The end-of-Message signal should be transmitted after all general inputs.
+The end-of-Message signal should be transmitted after general inputs / LED Commands.
 * Data format: Calling for 16bit-MCU (address: #0xF)
 
 ### Key No.
