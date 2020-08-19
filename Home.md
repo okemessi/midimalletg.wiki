@@ -13,7 +13,7 @@ Midimalletg is a MIDI mallet controller for marimba/other keyboard percussion pl
 
 # What is this wiki?
 
-This wiki is a specification for midimalletg. It mainly defines electronic specifications and system design, other than mechanical design (because we're trying to make the design highly portable and independent of mechanical design: See below).
+This wiki is a specification for midimalletg. It mainly defines electronic specifications and system design, other than mechanical design.
 
 # Development Policy
 
