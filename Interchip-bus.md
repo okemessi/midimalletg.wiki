@@ -44,7 +44,7 @@ The MCU boards are connected by 8P8C straight RJ45 cables, which are commonly us
 
 (C: Command(below) 1-3: Digit (1: right hand) a-g: Segment)
 
-###LED Command
+### LED Commands
 |Command|meaning|
 |---|---|
 |000|Lit (Dynamic lighting @ 20ms /digit)|
