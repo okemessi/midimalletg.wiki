@@ -36,7 +36,7 @@ The MCU boards are connected by 8P8C straight RJ45 cables, which are commonly us
 
 ## LED display (16-bit MCUs -> 8-bit MCU)
 * Data format: Command + LED data (a-g) x 3
-* Message length = 4byte
+* Message length = 3byte
 
 |ADEN | D7  | D6  | D5  | D4  | D3  | D2  | D1  | D0  ||ADEN | D7  | D6  | D5  | D4  | D3  | D2  | D1  | D0  ||ADEN | D7  | D6  | D5  | D4  | D3  | D2  | D1  | D0  | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |--- | --- | --- | --- | --- | --- | --- | --- | --- | --- |--- | --- | --- | --- | --- | --- | --- | --- | --- | 
