@@ -22,15 +22,15 @@ The MCU boards are connected by 8P8C straight RJ45 cables, which are commonly us
 * Data format: ADEN + (Hamming Syndrome) + MCU address
 * Message length = 1byte
 
-|MCU address|ADEN| D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 |(Hamming coded ID)|
+|MCU address|Chip ID|ADEN| D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 |
 |---|--- |--- |--- |--- |--- |--- |--- |--- |--- |---|
-||1   |0   |(A3⊕A2⊕A1)  |(A3⊕A1⊕A0)   |(A3⊕A2⊕A0)    |A3   |A2  |A1  |A0  |
-|#0|1|0|0|0|0|0|0|0|0|0x00|
-|#1|1|0|0|1|1|0|0|0|1|0x31|
-|#2|1|0|1|1|0|0|0|1|0|0x62|
-|#3|1|0|1|0|1|0|0|1|1|0x53|
-|#4|1|0|1|0|1|0|1|0|0|0x54|
-|#F (16-bit MCU: End-of-Message signal)|1|0|1|1|1|1|1|1|1|0x7F|
+||   |1|0   |(A3⊕A2⊕A1)  |(A3⊕A1⊕A0)   |(A3⊕A2⊕A0)    |A3   |A2  |A1  |A0  |
+|#0|0x00|1|0|0|0|0|0|0|0|0|
+|#1|0x31|1|0|0|1|1|0|0|0|1|
+|#2|0x62|1|0|1|1|0|0|0|1|0|
+|#3|0x53|1|0|1|0|1|0|0|1|1|
+|#4|0x54|1|0|1|0|1|0|1|0|0|
+|#F (16-bit MCU: End-of-Message signal)|0x7F|1|0|1|1|1|1|1|1|1|
 
 (A: MCU address (1-5))
 
@@ -66,7 +66,8 @@ The end-of-Message signal should be transmitted after all general inputs.
 * Data format: Calling for 16bit-MCU (address: #0xF)
 
 ### Key No.
-|Key No<br>|#1 Input (NW)|#2 Input (SW)|#3 Input (SE)|#4 Input (NE) (#MIDI Note No.)|
+ (#MIDI Note No.)
+|Key No<br>|#1 Input (NW) (id=0x31)|#2 Input (SW)(id=0x62)|#3 Input (SE)(id=0x53)|#4 Input (NE)(id=0x54)|
 |---|---|---|---|---|
 |0|Shift|-|-|Shift|
 |1|Key1(#17)|Key1(#16)|Key1(#45)|Key1(#43)|
