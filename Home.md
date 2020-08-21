@@ -3,9 +3,11 @@ Welcome to the midimalletg wiki!
 ## System Overview
 * [System Overview](https://github.com/okemessi/midimalletg/wiki/System-Overview)
 * [System block diagram](https://github.com/okemessi/midimalletg/wiki/System-block-diagram)
-## Specification
+## Functions
+* [On-device Settings](https://github.com/okemessi/midimalletg/wiki/On-device-Settings)
+## Specifications
 * [Interchip bus](https://github.com/okemessi/midimalletg/wiki/Interchip-bus)
-* [Hardware example](https://github.com/okemessi/midimalletg/wiki/Hardware-example) (Reference)(With pictures)
+* [Hardware example](https://github.com/okemessi/midimalletg/wiki/Hardware-example) (Only for reference)(With pictures)
 
 # What is this project?
 
