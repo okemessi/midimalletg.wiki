@@ -7,6 +7,7 @@ Welcome to the midimalletg wiki!
 * [On-device Settings](https://github.com/okemessi/midimalletg/wiki/On-device-Settings)
 ## Specifications
 * [Interchip bus](https://github.com/okemessi/midimalletg/wiki/Interchip-bus)
+* [Extended controller numbers](https://github.com/okemessi/midimalletg/wiki/Extended-Controller-numbers)
 * [Hardware example](https://github.com/okemessi/midimalletg/wiki/Hardware-example) (Only for reference)(With pictures)
 
 # What is this project?
