@@ -1,13 +1,15 @@
+(wip)
+
 MIDI controller numbers are extended for internal system configuration as shown below. Extended (CC# > 127) controllers are ONLY for internal processing and CANNOT be transmitted as MIDI messages.
 # Controller numbers
-|CC#|Messages|action|(note)|
-|---|---|---|---|
-|00-7F|MIDI CC|set & send|
+|CC#|Messages|action|max|(note)|
+|---|---|---|---|---|
+|00-7F|MIDI CC|set & send|0x7F|
 ||
-|A0|Polyphonic Key Pressure note|set & send|
-|A1|”|set|
-|A2|Polyphonic Key Pressure note value|set & send|
-|A3|”|set|
+|A0|Polyphonic Key Pressure note|set & send|0x7F|
+|A1|”|set|0x7F|
+|A2|Polyphonic Key Pressure note value|set & send|0x7F|
+|A3|”|set|0x7F|
 ||
 |B0|Channel|set|
 |B1|Max. Velocity|set|
@@ -17,7 +19,7 @@ MIDI controller numbers are extended for internal system configuration as shown 
 |B5|Curve select|set|(optional)
 |B6|Note-on length MSB|set|(7bitx2)
 |B7|Note-on length LSB|set|
-|B8|Octave|set|()
+|B8|Octave|set|(1-4-7)
 ||
 |C0|Program Change|set & send|
 ||
@@ -32,3 +34,4 @@ MIDI controller numbers are extended for internal system configuration as shown 
 |F1|Wait time|set|(ms)|
 |F2|Reject time|set|4 x ms|
 |F3|Crosstalk %|set|
+||
