@@ -10,9 +10,9 @@ This device has these functions:
 * 5pin-DIN MIDI output
 
 # System design
-These functions are implemented by five 8-bit, one 16(32)-bit MCUs connected by the RS-485 bus, which share the task of sensing and signal processing.
+These functions are implemented by five 8-bit, one 32-bit MCUs connected by the RS-485 bus, which share the task of sensing and signal processing.
 
-The most important task, keystroke detection, is shared by four MCUs; the 61 keys are divided into four regions (NE, NW, SE, SW: see below), each of which is handled by one 8-bit MCU.
+A-D conversion and pre-processing tasks are shared by four MCUs; the 61 keys are divided into four regions (NE, NW, SE, SW: see below), each of which is handled by one 8-bit MCU.
 
 Other input sources are handled by these four MCUs, and LEDs are driven by another 8-bit MCU.
 
