@@ -21,7 +21,7 @@ The main 16(32)-bit MCU processes the signals from the four MCUs and generates M
 For specific design, see [System block diagram](https://github.com/okemessi/midimalletg/wiki/System-block-diagram).
 
 ## Key map
-![key map](https://github.com/okemessi/midimalletg/blob/master/docs/keymap/region.png)
+![key map](https://github.com/okemessi/midimalletg/blob/master/docs/keymap/keymap.png)
 
 ## MCU units
 For availability, PIC microcontrollers are adopted.
