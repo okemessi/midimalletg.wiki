@@ -1,5 +1,3 @@
-(wip)
-
 MIDI controller numbers are extended for internal system configuration as shown below. Extended (CC# > 127) controllers are ONLY for internal processing and CANNOT be transmitted as MIDI messages.
 # Controller numbers
 |CC#|Messages|action|max|(note)|
@@ -11,27 +9,31 @@ MIDI controller numbers are extended for internal system configuration as shown 
 |A2|Polyphonic Key Pressure note value|set & send|0x7F|
 |A3|”|set|0x7F|
 ||
-|B0|Channel|set|
-|B1|Max. Velocity|set|
-|B2|Min. Velocity|set|
-|B3|Max. input level|set|
-|B4|Min. input level|set|
-|B5|Curve select|set|(optional)
-|B6|Note-on length MSB|set|(7bitx2)
-|B7|Note-on length LSB|set|
-|B8|Octave|set|(1-4-7)
+|B0|Channel|set|0x0F|
+|B1|Max. Velocity|set|0x7F|
+|B2|Min. Velocity|set|0x7F|
+|B3|Max. input level|set|0x7F|
+|B4|Min. input level|set|0x7F|
+|B5|Curve select|set|0x00~|(optional)
+|B6|Note-on length MSB|set|0x7F|(7bitx2)
+|B7|Note-on length LSB|set|0x7F|
+|B8|Octave|set|0x06
 ||
-|C0|Program Change|set & send|
+|C0|Program Change|set & send|0x7F|
 ||
-|D0|Channel Key Pressure|set & send|
+|D0|Channel Key Pressure|set & send|0x7F|
 ||
-|E0|Pitch Bend MSB|set & send|
-|E1|”|set|
-|E2|Pitch Bend LSB|set & send|
-|E3|”|set|
+|E0|Pitch Bend MSB|set & send|0x7F|
+|E1|”|set|0x7F|
+|E2|Pitch Bend LSB|set & send|0x7F|
+|E3|”|set|0x7F|
 ||
-|F0|Pregain|set|(0 x to 4 x) |
-|F1|Wait time|set|(ms)|
-|F2|Reject time|set|4 x ms|
-|F3|Crosstalk %|set|
-||
+|F0|Pregain|set|0x7F|(0 x to 4 x)|
+|F1|Wait time|set|0x7F|(ms)|
+|F2|Reject time|set|0x7F|4 x ms|
+|F3|Crosstalk %|set|0x7F|
+|FB|save patch setup to|EEPROM|0x0F|save CC# B0 ~ B8|
+|FC|load patch setup from|EEPROM|0x0F|save CC# B0 ~ B8|
+|FD|save trigger setup to|EEPROM|0x00|save CC# F0 ~ F3|
+|FE|load trigger setup from|EEPROM|0x03|load CC# F0 ~ F3|
+|FF|NULL|nothing|(Don't care)|For disabling faders, etc.|
