@@ -87,7 +87,7 @@ The end-of-Message signal should be transmitted after general inputs / LED Comma
 |15|Button2|Key15(#40)|Key15(#69)|Exp1|
 |16|Button3|Key16(#42)|Key16(#71)|Exp2|
 |17|Button4|Key17(#44)|Key17(#73)|Sw1|
-|18|Knob1||Key18(#75)|Sw2|
+|18|Fader3||Key18(#75)|Sw2|
 |19|||Key19(#76)||
 |20|||||
 |︙|||||
