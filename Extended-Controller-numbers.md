@@ -33,7 +33,7 @@ MIDI controller numbers are extended for internal system configuration as shown 
 |F2|Reject time|set|0x7F|4 x ms|
 |F3|Crosstalk %|set|0x7F|
 |FB|save patch setup to|EEPROM|0x0F|save CC# B0 ~ B8|
-|FC|load patch setup from|EEPROM|0x0F|save CC# B0 ~ B8|
-|FD|save trigger setup to|EEPROM|0x00|save CC# F0 ~ F3|
-|FE|load trigger setup from|EEPROM|0x03|load CC# F0 ~ F3|
+|FC|load patch setup from|EEPROM|0x0F|load CC# B0 ~ B8|
+|FD|save trigger & faders setup to|EEPROM|0x00|save CC# F0 ~ F3 & fader, button, etc. assign|
+|FE|load trigger & faders setup from|EEPROM|0x00|load CC# F0 ~ F3 & fader, button, etc. assign|
 |FF|NULL|nothing|(Don't care)|For disabling faders, etc.|
