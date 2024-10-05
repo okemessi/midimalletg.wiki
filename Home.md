@@ -12,11 +12,11 @@ Welcome to the midimalletg wiki!
 
 # What is this project?
 
-Midimalletg is a MIDI mallet controller for marimba/other keyboard percussion players. This project is currently being maintained by a single amateur developer. (from README.md)
+Midimalletg is a MIDI mallet controller for marimba/other keyboard percussion players. This project is developed as a hobby and personal project by okemessi. It is provided as-is because it is still under development. (from README.md)
 
 # What is this wiki?
 
-This wiki is a specification for midimalletg. It mainly defines electronic specifications and system design, other than mechanical design.
+This wiki is a technical note for midimalletg.　It describes the electrical and mechanical specifications and details of the control system.
 <!--
 # Development Policy
 
@@ -28,5 +28,3 @@ The development of this project will base on these policies:
 
 #3 Modifiability (Anyone can modify the spec easily (e.g. changing MCU chips, changing the number of keys, etc.))
 -->
-# Note
-This project is currently under development, and the content of this wiki changes frequently without notice.
